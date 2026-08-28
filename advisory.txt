@@ -1,0 +1,14 @@
+Today's Irrigation Recommendation
+Organisation: KJS Agriculture Research Centre
+		Home Farm Dashboard Irrigation Advisory Sensor Data Contact
+⚠ Alert: Water Stress Level Rising - Irrigate Within 6 Hours
+Plot ID: KJS-PLOT-014
+Farmer Name: Ramesh Patil
+Soil Moisture: 28% (measured 2 hours ago)
+
+Recommended Irrigation Duration: 45 minutes
+Water Stress Level: Moderate
+
+Note: The AI model recommends irrigating during the early morning hours to minimize evaporation loss.  Recommendation generated on 29/07/2026, valid for 24 hours.
+
+© 2026 K. J. Somaiya School of Engineering. All Rights Reserved.
