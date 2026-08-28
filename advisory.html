@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Irrigation Advisory - Smart Irrigation Advisory</title>
+<link rel="stylesheet" href="style.css">
+<style>
+nav{background-color: #b8db56;
+padding: 10px 0}
+nav ul{
+list-style: none;
+margin: 0;
+padding: 0;
+text-align: center;
+}
+nav ul li{
+display: inline-block;
+}
+nav ul li a {
+display: inline-block;
+padding: 10px 18px;
+color: #000000;
+text-decoration: none;
+font-weight: bold;
+}
+nav ul li a:hover {
+background-color: #61971b;
+color: #083632;
+text-decoration: underline;
+}
+.urgent-alert {
+background-color: #ff5252;
+color: #ffffff;
+font-size: 1.3em;
+font-weight: bold;
+text-align: center;
+padding: 15px;
+margin: 20px 0;
+border-radius: 8px;
+text-shadow: 1px 1px 3px #7f0000;
+animation: glow 1.5s infinite alternate;
+}
+@keyframes glow {
+from {
+box-shadow: 0 0 8px 2px rgba(255, 82, 82, 0.6);
+}
+to {
+box-shadow: 0 0 22px 8px rgba(255, 82, 82, 1);
+}
+}
+</style>
+</head>
+<body>
+<header style="background-color:#519b2f; padding:20px; border:3px solid #1b5e20;">
+<h1 style="color:#ffffff; text-align:center; margin:0;">Today's Irrigation Recommendation</h1>
+<p style="color:#ffeb3b;text-align:center; margin: 8px 0 0 0"><strong>Organisation:</strong> KJS Agriculture Research Centre</p>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="farm-info.html">Farm Dashboard</a></li>
+<li><a href="advisory.html">Irrigation Advisory</a></li>
+<li><a href="irrigation-table.html">Sensor Data</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</nav>
+<main>
+<section>
+
+<div class="urgent-alert">
+&#9888; Urgent: Water Stress Level Rising - Irrigate Within 6 Hours
+</div>
+
+<p><strong>Plot ID:</strong> KJS-PLOT-014</p>
+<p><strong>Farmer Name:</strong> Ramesh Patil</p>
+<p><strong>Soil Moisture:</strong> <mark>28%</mark> <small>(measured 2 hours ago)</small></p>
+<br>
+<p><strong>Recommended Irrigation Duration:</strong> <em>45 minutes</em></p>
+<p><strong>Water Stress Level:</strong> <mark>Moderate</mark></p>
+
+<hr>
+
+<p>
+<em>Note:</em> The AI model recommends irrigating during the
+<strong>early morning</strong> hours to minimize evaporation loss.
+<br>
+<small>Recommendation generated on 29/07/2026, valid for 24 hours.</small>
+</p>
+</section>
+</main>
+<footer>
+<hr>
+<p>&copy; 2026 K. J. Somaiya School of Engineering. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

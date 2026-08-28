@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Farm Information - Smart Irrigation Advisory</title>
+<link rel="stylesheet" href="style.css">
+<style>
+nav{background-color: #b8db56;
+padding: 10px 0}
+nav ul{
+list-style: none;
+margin: 0;
+padding: 0;
+text-align: center;
+}
+nav ul li{
+display: inline-block;
+}
+nav ul li a {
+display: inline-block;
+padding: 10px 18px;
+color: #000000;
+text-decoration: none;
+font-weight: bold;
+}
+nav ul li a:hover {
+background-color: #61971b;
+color: #083632;
+text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<header style="background-color:#519b2f; padding:20px; border:3px solid #1b5e20;">
+<h1 style="color:#ffffff; text-align:center; margin:0;">Farm Information &amp; Irrigation Resources</h1>
+<p style="color:#ffeb3b;text-align:center; margin: 8px 0 0 0"><strong>Organisation:</strong> KJS Agriculture Research Centre</p>
+</header>
+<nav>
+<ul><li><a href="index.html">Home</a></li>
+<li><a href="farm-info.html">Farm Dashboard</a></li>
+<li><a href="advisory.html">Irrigation Advisory</a></li>
+<li><a href="irrigation-table.html">Sensor Data</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</nav>
+<main>
+<section>
+<h2>Irrigation Workflow <i>(Step-by-step)</i></h2>
+<ol>
+<li>Collect soil moisture, temperature, and rainfall data from sensors</li>
+<li>Send sensor data to the <b>AI model</b> for analysis</li>
+<li>AI generates an irrigation recommendation</li>
+<li>Recommendation is displayed on the farmer's dashboard</li>
+<li>Farmer <mark>activates irrigation</mark> based on the recommendation</li>
+<li>System logs the irrigation event for future analysis</li>
+</ol>
+</section>
+<section>
+<h2>Sensors Used</h2>
+<div class="info-card">
+<b>Soil Moisture Sensor</b>
+<p>Measures water content in soil</p>
+</div>
+<div class="info-card">
+<b>Temperature Sensor</b>
+<p>Tracks ambient field temperature</p>
+</div>
+<div class="info-card">
+<b>Humidity Sensor</b>
+<p>Measures relative humidity</p>
+</div>
+<div class="info-card">
+<b>Rainfall Sensor</b>
+<p>Detects rainfall for irrigation adjustment</p>
+</div>
+</section>
+<section>
+<h2>Crop Stages <i>(Sugarcane)</i></h2>
+<dl>
+<dt><mark>Germination</mark></dt>
+<dd>Initial sprouting stage, requiring consistent soil moisture.</dd>
+<dt><mark>Tillering</mark></dt>
+<dd>Formation of multiple shoots; moderate water requirement.</dd>
+<dt><mark>Grand Growth</mark></dt>
+<dd>Rapid stem elongation stage with the <b>highest</b> water demand.</dd>
+<dt><mark>Maturity</mark></dt>
+<dd>Sugar accumulation stage; irrigation is <i>gradually reduced</i>.</dd>
+</dl>
+</section>
+</main>
+<footer>
+<hr>
+<p>&copy; 2026 K. J. Somaiya School of Engineering. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

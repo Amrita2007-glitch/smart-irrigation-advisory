@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Multimedia Awareness - Smart Irrigation Advisory</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Task 2: Internal CSS - navigation menu (same on every page) -->
+<style>
+    nav {
+        background-color: #2e7d32;
+        padding: 10px 0;
+    }
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+    nav ul li {
+        display: inline-block;
+    }
+    nav ul li a {
+        display: inline-block;
+        padding: 10px 18px;
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav ul li a:hover {
+        background-color: #1b5e20;
+        color: #ffeb3b;
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Multimedia Awareness Page</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farm-info.html">Farm Dashboard</a></li>
+        <li><a href="advisory.html">Irrigation Advisory</a></li>
+        <li><a href="irrigation-table.html">Sensor Data</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section>
+        <h2>Video: Understanding Smart Irrigation</h2>
+        <video width="480" height="270" controls>
+            <source src="media/smart-irrigation.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section>
+        <h2>Audio: Water Conservation Tips</h2>
+        <audio controls autoplay loop>
+            <source src="media/water-conservation.mp3" type="audio/mpeg">
+            Your browser does not support the audio tag.
+        </audio>
+    </section>
+</main>
+
+<footer>
+    <hr>
+    <p>&copy; 2026 K. J. Somaiya School of Engineering. All Rights Reserved.</p>
+</footer>
+
+<script>
+    window.onload = function() {
+        alert("Welcome to the Irrigation Advisory System");
+    };
+</script>
+
+</body>
+</html>

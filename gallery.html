@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Farm Gallery - Smart Irrigation Advisory</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="gallery.css">
+<style>
+nav{background-color: #b8db56;
+padding: 10px 0}
+nav ul{
+list-style: none;
+margin: 0;
+padding: 0;
+text-align: center;
+}
+nav ul li{
+display: inline-block;
+}
+nav ul li a {
+display: inline-block;
+padding: 10px 18px;
+color: #000000;
+text-decoration: none;
+font-weight: bold;
+}
+nav ul li a:hover {
+background-color: #61971b;
+color: #083632;
+text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<header style="background-color:#519b2f; padding:20px; border:3px solid #1b5e20;">
+<h1 style="color:#ffffff; text-align:center; margin:0;">Farm Gallery</h1>
+<p style="color:#ffeb3b;text-align:center; margin: 8px 0 0 0"><strong>Organisation:</strong> KJS Agriculture Research Centre</p>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="farm-info.html">Farm Dashboard</a></li>
+<li><a href="advisory.html">Irrigation Advisory</a></li>
+<li><a href="irrigation-table.html">Sensor Data</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</nav>
+<main>
+<section class="gallery-grid">
+<a href="#detail-crop">
+<figure>
+<img src="images/healthy-sugarcane.jpg"
+alt="Healthy Sugarcane Crop"
+title="Healthy Sugarcane Crop"
+width="300" height="200">
+<figcaption>Healthy Sugarcane Crop</figcaption>
+</figure>
+</a>
+<a href="#detail-drip">
+<figure>
+<img src="images/drip-irrigation.jpg"
+alt="Drip Irrigation System"
+title="Drip Irrigation System"
+width="300" height="200">
+<figcaption>Drip Irrigation System</figcaption>
+</figure>
+</a>
+<a href="#detail-sensor">
+<figure><img src="images/soil-moisture-sensor.jpg"
+alt="Soil Moisture Sensor"
+title="Soil Moisture Sensor"
+width="300" height="200">
+<figcaption>Soil Moisture Sensor</figcaption>
+</figure>
+</a>
+<a href="#detail-weather">
+<figure>
+<img src="images/weather-station.jpg"
+alt="Weather Monitoring Station"
+title="Weather Monitoring Station"
+width="300" height="200">
+<figcaption>Weather Monitoring Station</figcaption>
+</figure>
+</a>
+</section>
+<section>
+<h2>Details</h2>
+<article id="detail-crop">
+<h3>Healthy Sugarcane Crop</h3>
+<p>A well-irrigated sugarcane field in the grand growth stage, showing dense, healthy stalks.</p>
+</article>
+<article id="detail-drip">
+<h3>Drip Irrigation System</h3>
+<p>Drip lines deliver water directly to the root zone, reducing wastage and improving efficiency.</p>
+</article>
+<article id="detail-sensor">
+<h3>Soil Moisture Sensor</h3>
+<p>An IoT-enabled probe placed in the field to continuously measure soil water content.</p>
+</article>
+<article id="detail-weather">
+<h3>Weather Monitoring Station</h3>
+<p>Collects temperature, humidity, and rainfall data used by the AI advisory engine.</p>
+</article>
+</section>
+</main>
+<footer>
+<hr>
+<p>&copy; 2026 K. J. Somaiya School of Engineering. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

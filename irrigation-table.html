@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Irrigation Table - Smart Irrigation Advisory</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="table.css">
+<style>
+nav{background-color: #b8db56;
+padding: 10px 0}
+nav ul{
+list-style: none;
+margin: 0;
+padding: 0;
+text-align: center;
+}
+nav ul li{
+display: inline-block;
+}
+nav ul li a {
+display: inline-block;
+padding: 10px 18px;
+color: #000000;
+text-decoration: none;
+font-weight: bold;
+}
+nav ul li a:hover {
+background-color: #61971b;
+color: #083632;
+text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<header style="background-color:#519b2f; padding:20px; border:3px solid #1b5e20;">
+<h1 style="color:#ffffff; text-align:center; margin:0;">Soil Moisture and Irrigation recommendations</h1>
+<p style="color:#ffeb3b;text-align:center; margin: 8px 0 0 0"><strong>Organisation:</strong> KJS Agriculture Research Centre</p>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="farm-info.html">Farm Dashboard</a></li>
+<li><a href="advisory.html">Irrigation Advisory</a></li>
+<li><a href="irrigation-table.html">Sensor Data</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</nav>
+<main>
+<table>
+<caption>Live Sensor Data and AI Irrigation Recommendations</caption>
+<thead>
+<tr>
+<th>Plot ID</th>
+<th>Farmer Name</th>
+<th>Soil Moisture (%)</th>
+<th>Weather</th>
+<th>Irrigation Recommendation</th>
+<th>Water Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KJS-PLOT-014</td>
+<td>Ramesh Patil</td>
+<td>28</td>
+<td>Sunny</td>
+<td>Irrigate Now</td>
+<td>45 min</td>
+</tr>
+<tr>
+<td>KJS-PLOT-021</td>
+<td>Suresh Jadhav</td>
+<td>52</td>
+<td>Cloudy</td>
+<td colspan="2">No Irrigation Needed</td>
+</tr>
+<tr>
+<td rowspan="2">KJS-PLOT-032</td>
+<td>Anita More</td>
+<td>34</td>
+<td>Partly Cloudy</td>
+<td>Irrigate in Evening</td>
+<td>30 min</td>
+</tr>
+<tr>
+<td>Anita More</td>
+<td>34</td>
+<td>Partly Cloudy</td>
+<td>Recheck after 6 hrs</td>
+<td>--</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<td colspan="6">Data last updated: 29/07/2026, 09:00 AM</td>
+</tr>
+</tfoot>
+</table>
+</main>
+<footer>
+<hr>
+<p>&copy; 2026 K. J. Somaiya School of Engineering. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

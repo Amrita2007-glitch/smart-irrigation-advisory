@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Farm Plot Map - Smart Irrigation Advisory</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Task 2: Internal CSS - navigation menu (same on every page) -->
+<style>
+    nav {
+        background-color: #2e7d32;
+        padding: 10px 0;
+    }
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+    nav ul li {
+        display: inline-block;
+    }
+    nav ul li a {
+        display: inline-block;
+        padding: 10px 18px;
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav ul li a:hover {
+        background-color: #1b5e20;
+        color: #ffeb3b;
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Farm Plot Navigation</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="farm-info.html">Farm Dashboard</a></li>
+        <li><a href="advisory.html">Irrigation Advisory</a></li>
+        <li><a href="irrigation-table.html">Sensor Data</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section>
+        <h2>Click on a plot to view its details</h2>
+
+        <img src="images/farm-map.jpg" alt="Farm Map" width="600" height="400"
+             usemap="#farmPlotMap">
+
+        <map name="farmPlotMap">
+            <area shape="rect" coords="10,10,190,190" href="#plotA" alt="Plot A" title="Plot A">
+            <area shape="rect" coords="210,10,390,190" href="#plotB" alt="Plot B" title="Plot B">
+            <area shape="rect" coords="410,10,590,190" href="#plotC" alt="Plot C" title="Plot C">
+        </map>
+    </section>
+
+    <section>
+        <article id="plotA">
+            <h3>Plot A</h3>
+            <p>Area: 2.5 acres | Crop Stage: Tillering | Soil Type: Black Cotton Soil</p>
+        </article>
+        <article id="plotB">
+            <h3>Plot B</h3>
+            <p>Area: 3.1 acres | Crop Stage: Grand Growth | Soil Type: Loamy Soil</p>
+        </article>
+        <article id="plotC">
+            <h3>Plot C</h3>
+            <p>Area: 1.8 acres | Crop Stage: Maturity | Soil Type: Red Soil</p>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <hr>
+    <p>&copy; 2026 K. J. Somaiya School of Engineering. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f8f4;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    color: #2e7d32;
+}
+
+footer {
+    background-color: #2e7d32;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #ffeb3b;
+}
+
+section, main {
+    padding: 15px;
+}
+
+.card {
+    border: 1px solid #000000;
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15);
+    padding: 16px;
+    background-color: #faf878;
+}
+
+.card .link-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.card .link-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #b9a50f;
+}
+
+.card .link-list li a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.card .link-list li a:hover {
+    color: #ff6f00;
+}
+
+.info-card {
+    display: inline-block;
+    width: 220px;
+    margin: 10px;
+    padding: 15px;
+    border: 1px solid #8f7a7a;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}

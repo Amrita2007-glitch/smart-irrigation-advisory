@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Farmer Registration - Smart Irrigation Advisory</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="form.css">
+<style>
+nav{background-color: #b8db56;
+padding: 10px 0}
+nav ul{
+list-style: none;
+margin: 0;
+padding: 0;
+text-align: center;
+}
+nav ul li{
+display: inline-block;
+}
+nav ul li a {
+display: inline-block;
+padding: 10px 18px;
+color: #000000;
+text-decoration: none;
+font-weight: bold;
+}
+nav ul li a:hover {
+background-color: #61971b;
+color: #083632;
+text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<header style="background-color:#519b2f; padding:20px; border:3px solid #1b5e20;">
+<h1 style="color:#ffffff; text-align:center; margin:0;">Farm Registration Form</h1>
+<p style="color:#ffeb3b;text-align:center; margin: 8px 0 0 0"><strong>Organisation:</strong> KJS Agriculture Research Centre</p>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="farm-info.html">Farm Dashboard</a></li>
+<li><a href="advisory.html">Irrigation Advisory</a></li>
+<li><a href="irrigation-table.html">Sensor Data</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</nav>
+<main>
+<form action="#" method="post" enctype="multipart/form-data">
+<fieldset>
+<legend>Personal Details</legend>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" placeholder="Enter your full name" required autofocus><br><br>
+<label for="mobile">Mobile Number:</label>
+<input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" pattern="[0-9]{10}" required><br><br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="name@example.com" required><br><br>
+</fieldset>
+<fieldset>
+<legend>Farm Details</legend>
+<label for="plotid">Plot ID:</label>
+<input type="text" id="plotid" name="plotid" placeholder="e.g., KJS-PLOT-014" required><br><br>
+<label for="village">Village:</label>
+<input type="text" id="village" name="village" placeholder="Enter village name" required><br><br>
+<label for="cropstage">Crop Stage:</label>
+<select id="cropstage" name="cropstage" required>
+<option value="">-- Select --</option>
+<option value="germination">Germination</option>
+<option value="tillering">Tillering</option>
+<option value="grand_growth">Grand Growth</option>
+<option value="maturity">Maturity</option>
+</select><br><br>
+<label for="soiltype">Soil Type:</label>
+<select id="soiltype" name="soiltype" required>
+<option value="">-- Select --</option>
+<option value="black">Black Cotton Soil</option>
+<option value="loamy">Loamy Soil</option>
+<option value="red">Red Soil</option>
+<option value="sandy">Sandy Soil</option>
+</select><br><br>
+<label>Irrigation Method:</label>
+<input type="radio" id="drip" name="irrigation" value="drip" required> <label for="drip">Drip</label>
+<input type="radio" id="sprinkler" name="irrigation" value="sprinkler"> <label for="sprinkler">Sprinkler</label>
+<input type="radio" id="flood" name="irrigation" value="flood"> <label for="flood">Flood</label><br><br>
+<label for="regdate">Date:</label>
+<input type="date" id="regdate" name="regdate" required><br><br>
+<label for="photo">Farm Photo (Upload):</label>
+<input type="file" id="photo" name="photo" accept="image/*"><br><br>
+</fieldset>
+<input type="submit" value="Register">
+<input type="reset" value="Clear Form">
+</form>
+</main>
+<footer>
+<hr>
+<p>&copy; 2026 K. J. Somaiya School of Engineering. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
